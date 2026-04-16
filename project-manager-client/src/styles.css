@@ -1,0 +1,304 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 36px;
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar a:first-child {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navbar a,
+.navbar button {
+  color: white;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar button:hover {
+  opacity: 0.8;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px 40px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: #0f172a;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+  color: #1e293b;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #334155;
+  box-shadow: 0 0 0 3px rgba(51, 65, 85, 0.08);
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 14px 18px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #334155;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #1e293b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.grid .card {
+  margin-bottom: 0;
+  padding: 22px;
+}
+
+.grid .card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.grid .card p {
+  color: #475569;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.actions a,
+.actions button {
+  width: auto;
+  margin-top: 0;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.actions a {
+  background: #e2e8f0;
+  color: #1e293b;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.actions button {
+  background: #dc2626;
+}
+
+.actions button:hover {
+  background: #b91c1c;
+}
+
+p {
+  margin-top: 10px;
+}
+
+.auth-page {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+}
+
+.message {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 14px;
+  border: 1px solid #fecaca;
+}
+
+.empty-text {
+  text-align: center;
+  color: #64748b;
+  padding: 24px 0;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.task-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+  color: #475569;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .page {
+    margin-top: 24px;
+    padding: 0 14px 24px;
+  }
+
+  .card {
+    border-radius: 16px;
+    padding: 18px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions a,
+  .actions button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navbar span {
+  color: #cbd5e1;
+  font-size: 14px;
+  }
+  
+  .upload-form {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  }
+
+  .upload-form input[type="file"] {
+  background: #fff;
+  padding: 10px;
+  }
+
+  .upload-message {
+  font-size: 14px;
+  color: #475569;
+  margin-top: 8px;
+  }
+
+  .submission-form {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  }
+
+  .submissions-block {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  }
+
+  .submissions-block h4 {
+  margin: 0 0 12px;
+  color: #0f172a;
+  }
+
+  .submission-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  }
+
+  .submission-files ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  }
+
+  .submission-files a {
+  color: #1d4ed8;
+  }
+}
